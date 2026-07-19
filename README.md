@@ -20,7 +20,7 @@ Repent of your sins and believe in Jesus Christ as LORD (God) and Savior, then y
 > *(John 3:16)*
 
 
-## Recommended Resources
+---
 
 First of all, I recommend you read the word of the Lord Jesus Christ in the ESV translation: [ESV Bible](https://www.esv.org/)
 
