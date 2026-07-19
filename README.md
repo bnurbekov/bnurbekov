@@ -18,3 +18,20 @@ Repent of your sins and believe in Jesus Christ as LORD (God) and Savior, then y
 
 > “For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.”
 > *(John 3:16)*
+
+
+## Recommended Resources
+
+First of all, I recommend you read the word of the Lord Jesus Christ in the ESV translation: [ESV Bible](https://www.esv.org/)
+
+**Confession of Faith**
+- [The Second London Baptist Confession of Faith (1689)](https://founders.org/library-book/1689-confession/)
+
+**Sermons**
+- [Grace Church Sun Valley](https://www.youtube.com/@GraceChurchSunValley)
+
+**Ministries**
+- [Ligonier Ministries](https://www.ligonier.org/)
+- [Desiring God](https://www.desiringgod.org/)
+- [Got Questions](https://www.gotquestions.org/)
+- [Grace to You](https://www.gty.org/)
